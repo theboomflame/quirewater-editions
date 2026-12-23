@@ -30,3 +30,9 @@ body{font-size:1.06rem}.top{min-height:4.9rem}.hero.premium-hero{background:#302
 .reading-list{max-width:59rem}.reading-list article{border-top:1px solid var(--rule);padding:1.8rem 0 2.4rem}.reading-line{font:700 clamp(1.35rem,2vw,2rem)/1.4 Playfair,Georgia,serif;max-width:42ch;color:var(--wine);letter-spacing:-.02em}
 .premium-hero :focus-visible{outline-color:#ffe0a2}
 @media(max-width:740px){.premium-hero .hero-grid{grid-template-columns:1fr}.premium-hero h1{font-size:clamp(3rem,10vw,5.5rem)}.top{min-height:0}.top nav a{font-size:.88rem}.hero-link{margin-left:.25rem}}
+
+/* Keep the main navigation in reach. */
+html{scroll-padding-block-start:8rem}
+body > header{position:sticky;inset-block-start:0;z-index:30;background:var(--paper)}
+.skip:focus{z-index:50}
+@media(max-width:640px){html{scroll-padding-block-start:8.75rem}}
