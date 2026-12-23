@@ -51,3 +51,15 @@ main{scroll-margin-top:8rem}
 .premium-hero .hero-grid{grid-template-columns:minmax(0,1fr);gap:clamp(1.35rem,3vw,2.5rem)}.premium-hero .hero-grid>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;column-gap:1.5rem;border-bottom:1px solid #b0a594;padding-bottom:clamp(1.15rem,3.3vw,2.75rem)}.premium-hero h1{grid-column:1/-1;max-width:unset;font-size:clamp(3.4rem,8.3vw,8.25rem);color:#362824;margin-bottom:.9rem}.premium-hero p{margin:0;max-width:34ch}.premium-hero .button{margin:0;background:var(--wine);color:var(--paper)}.premium-hero .button:hover{background:#673448}.premium-hero .hero-link{color:#3e2830;padding-inline:0;margin:0;justify-self:start;grid-column:1/-1}.premium-hero .press-image img{width:100%;max-height:27rem;aspect-ratio:2.55/1;object-position:50% 69%}
 .premium-hero :focus-visible{outline-color:#57313e}
 @media(max-width:720px){.premium-hero .hero-grid>div{grid-template-columns:1fr;gap:.55rem;justify-items:start}.premium-hero h1{font-size:clamp(3.1rem,12vw,6.6rem);line-height:.96}.premium-hero .press-image img{aspect-ratio:3/2}}
+
+.folio[open] .folio-leaf{animation-duration:.58s}.press-title{background:#eae4d5;border-block-end:1px solid var(--rule)}.press-title h1{max-width:none}.press-catalogue .book-cover img{transform-origin:0 50%;transition:transform .5s cubic-bezier(.21,.73,.32,1),box-shadow .5s ease}.press-catalogue .book-cover:is(:hover,:focus-visible) img{transform:perspective(600px) rotateY(-12deg) translateY(-5px);box-shadow:17px 18px 29px #271b1750}.press-plate .detail-grid figure{background:#e0d4c0;border:1px solid #ad9781}.excerpt-leaf{background:#fcf8eb;border-block-start:1px solid var(--rule)}.excerpt-leaf:target .wrap{animation:readLeaf .64s ease-out both;transform-origin:0 50%}
+@media(prefers-reduced-motion:no-preference){
+ @view-transition{navigation:auto}
+ main{view-transition-name:press-main}
+ ::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+ ::view-transition-old(press-main){animation:pressOut .26s ease both}
+ ::view-transition-new(press-main){animation:pressIn .6s cubic-bezier(.21,.73,.32,1) both}
+}
+@keyframes pressOut{to{opacity:0;transform:translateX(-8px)}}
+@keyframes pressIn{from{opacity:.35;transform:translateX(10px)}to{opacity:1;transform:none}}
+@media(prefers-reduced-motion:reduce){.press-catalogue .book-cover img{transition:none}.press-catalogue .book-cover:is(:hover,:focus-visible) img{transform:none}.excerpt-leaf:target .wrap,.folio[open] .folio-leaf{animation:none}}
