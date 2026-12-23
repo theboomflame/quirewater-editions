@@ -21,3 +21,12 @@ footer{padding:1.9rem 0;border-top:1px solid var(--rule);color:var(--muted);font
 @media(max-width:720px){.wrap{width:calc(100% - 32px)}.top{flex-direction:column;align-items:start;min-height:0;gap:.25rem;padding:15px 0 5px}nav{width:100%}nav ul{justify-content:space-between;gap:9px}nav a{font-size:.94rem}.hero-grid,.split,.detail-grid{grid-template-columns:1fr;gap:1.6rem}.catalogue{grid-template-columns:1fr;gap:2.15rem}.hero-books{gap:7px;margin-top:.35rem}.book-hero figure{grid-row:2}.book-cover img{max-height:310px}.foot{flex-direction:column}}
 @media(max-width:350px){.filter{gap:5px}.filter button{padding:.5rem .55rem}}
 
+
+/* Publisher catalogue and reading room */
+:root{--wine:#442230;--ink:#292623;--paper:#f8f5ed;--wash:#eee6d9;--rule:#b9aa9a;--muted:#5d554e;--max:81rem}
+body{font-size:1.06rem}.top{min-height:4.9rem}.hero.premium-hero{background:#302d2b;color:var(--paper);padding-block:clamp(2.15rem,5.2vw,5.8rem)}.premium-hero .hero-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(2rem,5vw,4.7rem)}.premium-hero h1{max-width:11ch;font-size:clamp(3.6rem,7vw,7.1rem);line-height:.98}.premium-hero p{margin-top:1.5rem;max-width:31ch}.hero-link{display:inline-block;padding:.65rem .3rem;margin-left:.65rem;color:var(--paper);font-weight:700}
+.press-image{min-width:0;margin:0}.press-image img{width:100%;aspect-ratio:3/2;object-fit:cover;display:block}.press-image figcaption{font-size:.84rem;color:var(--muted);margin-top:.55rem}
+.catalogue .book-cover{padding:clamp(1rem,3.35vw,3rem);margin-bottom:1.05rem;background:#eee8da}.catalogue .book:nth-child(2) .book-cover{background:#e7e7e1}.catalogue .book:nth-child(3) .book-cover{background:#eae0da}.catalogue h3 a{display:inline-block}.catalogue p{margin-bottom:.75rem}.author{font-weight:700;color:var(--muted)}
+.reading-list{max-width:59rem}.reading-list article{border-top:1px solid var(--rule);padding:1.8rem 0 2.4rem}.reading-line{font:700 clamp(1.35rem,2vw,2rem)/1.4 Playfair,Georgia,serif;max-width:42ch;color:var(--wine);letter-spacing:-.02em}
+.premium-hero :focus-visible{outline-color:#ffe0a2}
+@media(max-width:740px){.premium-hero .hero-grid{grid-template-columns:1fr}.premium-hero h1{font-size:clamp(3rem,10vw,5.5rem)}.top{min-height:0}.top nav a{font-size:.88rem}.hero-link{margin-left:.25rem}}
