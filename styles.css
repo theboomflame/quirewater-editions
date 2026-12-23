@@ -36,3 +36,18 @@ html{scroll-padding-block-start:8rem}
 body > header{position:sticky;inset-block-start:0;z-index:30;background:var(--paper)}
 .skip:focus{z-index:50}
 @media(max-width:640px){html{scroll-padding-block-start:8.75rem}}
+
+/* A reading desk: each original jacket can open to its own excerpt. */
+header{position:sticky;top:0;z-index:5;background:var(--paper)}.skip{position:fixed;z-index:7} main [id]{scroll-margin-top:8rem}
+.folio-section{background:#f2eee4}.folio-grid{display:grid;grid-template-columns:minmax(14rem,.72fr) minmax(0,1.43fr);gap:clamp(1.6rem,6vw,6rem)}.folio-grid h2{font-size:clamp(2.65rem,5.9vw,5.85rem);max-width:9ch}.folio-grid p{max-width:27ch}.folio-index-link{font-weight:700;display:inline-block;margin-top:1rem}
+.folio{border-top:1px solid #998775}.folio:last-child{border-bottom:1px solid #998775}.folio summary{list-style:none;min-height:6.9rem;padding:.7rem .75rem;cursor:pointer;display:grid;grid-template-columns:3.7rem minmax(0,1fr) 1.6rem;gap:clamp(.8rem,3vw,1.75rem);align-items:center}.folio summary::-webkit-details-marker{display:none}.folio summary:hover{background:#e8dfd0}.folio summary img{width:100%;box-shadow:4px 4px 10px #2e1c1640;transform-origin:left center;transition:transform .28s ease}.folio[open] summary img{transform:perspective(340px) rotateY(-17deg)}.folio-title{display:grid;gap:.4rem}.folio-title strong{font:700 clamp(1.44rem,3.28vw,2.55rem)/1.08 Playfair,Georgia,serif;letter-spacing:-.035em}.folio-title small{font-size:.89rem;color:#564947}.folio-toggle::before{content:"+";font-size:1.5rem}.folio[open] .folio-toggle::before{content:"−"}
+.folio-leaf{padding:1rem clamp(1.1rem,4vw,3rem) 1.45rem;background:#fcf8eb;border-inline-start:3px solid #ad8467;transform-origin:left center}.folio[open] .folio-leaf{animation:readLeaf .31s ease-out both}.folio-leaf blockquote{font-size:clamp(1.18rem,2.2vw,1.78rem);line-height:1.42;letter-spacing:-.015em;margin:0 0 1rem;color:#392a25}.folio-leaf a{font-weight:700}
+@keyframes readLeaf {from{transform:perspective(720px) rotateY(-7deg);opacity:.2}to{transform:none;opacity:1}}
+@media(max-width:760px){.folio-grid{grid-template-columns:1fr}.folio-grid h2{max-width:none}.folio-index-link{margin-top:.25rem}.folio summary{grid-template-columns:3.2rem minmax(0,1fr) 1.2rem}}
+@media(prefers-reduced-motion:reduce){.folio summary img{transition:none}.folio[open] summary img{transform:none}.folio[open] .folio-leaf{animation:none}}
+/* Frontispiece composition: the first photograph spans the full title block. */
+main{scroll-margin-top:8rem}
+.hero.premium-hero{background:#eae4d5;color:var(--ink);border-bottom:1px solid var(--rule)}
+.premium-hero .hero-grid{grid-template-columns:minmax(0,1fr);gap:clamp(1.35rem,3vw,2.5rem)}.premium-hero .hero-grid>div{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:baseline;column-gap:1.5rem;border-bottom:1px solid #b0a594;padding-bottom:clamp(1.15rem,3.3vw,2.75rem)}.premium-hero h1{grid-column:1/-1;max-width:unset;font-size:clamp(3.4rem,8.3vw,8.25rem);color:#362824;margin-bottom:.9rem}.premium-hero p{margin:0;max-width:34ch}.premium-hero .button{margin:0;background:var(--wine);color:var(--paper)}.premium-hero .button:hover{background:#673448}.premium-hero .hero-link{color:#3e2830;padding-inline:0;margin:0;justify-self:start;grid-column:1/-1}.premium-hero .press-image img{width:100%;max-height:27rem;aspect-ratio:2.55/1;object-position:50% 69%}
+.premium-hero :focus-visible{outline-color:#57313e}
+@media(max-width:720px){.premium-hero .hero-grid>div{grid-template-columns:1fr;gap:.55rem;justify-items:start}.premium-hero h1{font-size:clamp(3.1rem,12vw,6.6rem);line-height:.96}.premium-hero .press-image img{aspect-ratio:3/2}}
